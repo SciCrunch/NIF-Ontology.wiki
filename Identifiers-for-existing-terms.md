@@ -1,0 +1,1 @@
+In the transition from neurolex please use `http://uri.neuinfo.org/nif/nifstd/` as the IRI prefix for existing neurolex identifiers that are not currently part of nifstd.
