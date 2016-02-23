@@ -2,7 +2,7 @@
 The interlex identifier format is as follows:  
  * fragment is `ilx_1234567`  
  * curie is `ILX:1234567`  
- * IRI is tbd.
+ * IRI is `http://uri.interlex.org/base/ilx_1234567`.
 
 Until interlex is up and running to accept new terms we have a manual solution.  
 
