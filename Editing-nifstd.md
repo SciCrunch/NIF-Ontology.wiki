@@ -1,5 +1,7 @@
 ## Protege
 ### Use Protege 5
+1. Download and install protege here http://protege.stanford.edu/products.php#desktop-protege
+
 Following the transition to ttl for serializing nifstd you will need to use an ontology loader that can serialize ttl files deterministically. The excellent news is that [protege 5](https://github.com/protegeproject/protege-distribution/releases/tag/protege-5.0.0) now uses owlapi 4.1.3+ which has deterministic turtle, so as long as you use protege 5 or later, you should have no issues getting good diffs after serialization.
 
 ### How to load the development version of nif.ttl
