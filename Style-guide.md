@@ -6,4 +6,4 @@
 
 3.  Make sure that subclasses of concepts contain the parent class label, e.g., Spiking behavior > Fast spiking behavior, rather than "Fast".  However, as names of neuron classes will be automatically generated from phenotypes, "Fast" may be used as a display label.
 
-4.  
+4.  Arabic numerals, e.g., layer 2 vs layer II, although Roman numerals should be listed as synonyms
