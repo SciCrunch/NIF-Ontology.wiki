@@ -10,6 +10,7 @@ NOPE! Turns out that [protege 5 beta 21](https://github.com/protegeproject/prote
 1. clone this repository `git clone https://github.com/SciCrunch/NIF-Ontology.git` (or your fork)
 2. navigate to `NIF-Ontology/ttl/` and run protege from that folder so that the `catalog-v001.xml` located there can point to the local versions of the ttl files.
 3. From the protege interface load `NIF-Ontology/ttl/nif.ttl` and edit away!
+4. Make sure to set `View -> Show all loaded ontologies` otherwise deprecated classes will be missing their annotations.
 
 
 ## Caution
