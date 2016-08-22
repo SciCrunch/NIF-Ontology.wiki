@@ -7,7 +7,7 @@
 ~~NOPE! Turns out that [protege 5 beta 21](https://github.com/protegeproject/protege/releases/tag/protege-parent-5.0.0-beta-21) is the last known good version. The production release of protege 5 uses some other ttl serializer which produces absolute garbage and cannot be easily configured.~~
 
 ### Use [ttl-convert](https://github.com/tgbugs/ttl-convert)
-In order to make diffs human readable please use [ttl-convert](https://github.com/tgbugs/ttl-convert) to transform the ttl the Protege outputs into the format that matches NIF.
+In order to make diffs human readable please use [ttl-convert](https://github.com/tgbugs/ttl-convert) to transform the ttl the Protege outputs into the format that matches NIFSTD.
 
 
 ### How to load the development version of nif.ttl
