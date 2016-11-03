@@ -1,4 +1,4 @@
-There are a number of scripts that live in https://github.com/tgbugs/pyontutils that generate files in the NIF-Ontology repository. These scripts require https://github.com/tgbugs/ttl-convert to work.
+There are a number of scripts that live in https://github.com/tgbugs/pyontutils that generate files in the NIF-Ontology repository.
 
 The following scripts generate ttl files:
  - https://github.com/tgbugs/pyontutils/blob/master/scr_sync.py
