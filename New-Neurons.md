@@ -2,6 +2,8 @@
 
 2. Python code that generates the new neuron ttl files
 
+https://github.com/tgbugs/pyontutils/blob/master/neurons.py
+
 https://github.com/tgbugs/pyontutils/blob/master/nif_neuron.py
 
 https://github.com/tgbugs/pyontutils/blob/master/resources/26451489%20table%201.csv
