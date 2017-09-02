@@ -6,8 +6,8 @@
 5. Run [ttlfmt.py](https://github.com/tgbugs/pyontutils/blob/master/ttlfmt.py) on any of the files you have modified before committing changes so that the diffs will be minimal and the format will match the default in NIFSTD.
 
 ## How to load the development version of nif.ttl
-1. clone this repository `git clone https://github.com/SciCrunch/NIF-Ontology.git` (or your fork)
-2. navigate to `NIF-Ontology/ttl/` and run protege from that folder so that the `catalog-v001.xml` located there can point to the local versions of the ttl files.
+1. Clone this repository `git clone https://github.com/SciCrunch/NIF-Ontology.git` (or your fork)
+2. You can run protege from any location. As long as you load the ontology according to step 3 protege will be able to find `catalog-v001.xml` located in `NIF-Ontology/ttl/` and can then point to the local versions of the ttl files.
 3. From the protege interface load `NIF-Ontology/ttl/nif.ttl` and edit away!
 4. Make sure to set `View -> Show all loaded ontologies` otherwise deprecated classes will be missing their annotations.
 
