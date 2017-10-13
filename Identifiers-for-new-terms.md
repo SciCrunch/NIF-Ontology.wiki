@@ -1,4 +1,4 @@
-###All new terms in nifstd will use interlex identifiers.  
+### All new terms in nifstd will use interlex identifiers.  
 The interlex identifier format is as follows:  
  * fragment is `ilx_1234567`  
  * curie is `ILX:1234567`  
